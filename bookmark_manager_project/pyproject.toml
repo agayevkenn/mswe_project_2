@@ -1,0 +1,16 @@
+[project]
+name = "bookmark-manager-api"
+version = "1.0.0"
+description = "A small authenticated REST API for personal bookmarks"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
